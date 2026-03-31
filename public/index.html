@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraQ | Maximum Intelligence on Apple Silicon</title>
+    <meta name="description" content="UltraQ is the ultimate MFRS pipeline CLI, routing queries between massive SSD-streamed Flash MoE models and TurboQuant dense contexts for Apple Silicon Macs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="logo">UltraQ <span>// MFRS</span></div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#pipeline">Pipeline</a>
+            <a href="#docs" class="btn btn-outline">Documentation</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content fade-in">
+            <h1 class="gradient-text">Massive Intelligence.<br>Zero Compromise.</h1>
+            <p class="subtitle">An Ollama-like intelligent proxy that dynamically streams massive 35B+ MoE models or compresses massive 32k+ contexts on constraints as tight as a 24GB Mac.</p>
+            <div class="cta-group">
+                <a href="#get-started" class="btn btn-primary pulse">Install UltraQ</a>
+                <a href="#docs" class="btn btn-secondary">View the GitHub</a>
+            </div>
+            
+            <div class="code-terminal float-anim">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <code>
+                    <span class="prompt">$</span> ultraq run "MoE-35B-MFRS"<br>
+                    <span class="output">Hardware profile: 64GB M4 detected.</span><br>
+                    <span class="output">Autotuning slot-bank = 256.</span><br>
+                    <span class="output">Streaming active experts from SSD... Ready.</span><br>
+                    <span class="prompt">$</span> 
+                </code>
+            </div>
+        </div>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </header>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title slide-up">The <span class="highlight">MFRS</span> Pipeline</h2>
+            <div class="grid">
+                <div class="card glass hover-lift slide-up" style="animation-delay: 0.1s;">
+                    <div class="icon">⚡️</div>
+                    <h3>MoE Flash Streaming</h3>
+                    <p>Integrates anemll-flash-mlx natively. Streams active experts from SSD directly into a tuned slot-bank. Run 35B+ parameters securely on 24GB without swapping.</p>
+                </div>
+                <div class="card glass hover-lift slide-up" style="animation-delay: 0.2s;">
+                    <div class="icon">🧠</div>
+                    <h3>Render-of-Thought (RoT)</h3>
+                    <p>Complex reasoning queries are caught by the proxy and visually compressed into multi-step trace points, bypassing massive CoT token limits.</p>
+                </div>
+                <div class="card glass hover-lift slide-up" style="animation-delay: 0.3s;">
+                    <div class="icon">📚</div>
+                    <h3>Shorthand Truncation</h3>
+                    <p>Feeds massive diagnostic logs or EHR documents into the Vault-certified Shorthand Compressor, replacing overlength context with intelligent prompt pointers.</p>
+                </div>
+                <div class="card glass hover-lift slide-up" style="animation-delay: 0.4s;">
+                    <div class="icon">💾</div>
+                    <h3>TurboQuant Max-Context</h3>
+                    <p>When contexts demand pure raw density, the smart router bypasses MLX entirely and kicks the prompt into a TurboQuant dense proxy with ~5x KV compression.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Built for Apple Silicon. MFRS Architecture. 2026.</p>
+    </footer>
+</body>
+</html>
