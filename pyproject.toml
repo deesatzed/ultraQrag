@@ -1,0 +1,19 @@
+[project]
+name = "ultraq"
+version = "0.1.0"
+description = "Ollama-like intelligent RAG and hybrid backend routing for MLX and TurboQuant"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+    "mlx>=0.14.0",
+    "mlx-lm>=0.14.0"
+]
+
+[project.scripts]
+ultraq = "ultraq.cli:app"
